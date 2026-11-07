@@ -1,6 +1,5 @@
 # mi-portafolio-profesional
 Portafolio profesional de proyectos de analítica de datos.
-# Mi portafolio profesional
 
 # Portafolio Profesional | Ingeniería de Software y Analítica de Datos
 
