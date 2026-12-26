@@ -11,7 +11,7 @@ Proyecto de limpieza, validación y visualización de datos comerciales para la 
 
 ## Archivos incluidos
 - `Proyecto.ipynb`: ETL y análisis exploratorio con Pandas.
-- `ventas_navidenas.csv`: base depurada.
+- `base_ventas_retail.csv`: base depurada.
 - `ventas_navidenas.pbix`: modelo, medidas DAX y tablero interactivo.
 - `dashboard_navidad.png`: vista previa del reporte.
 
